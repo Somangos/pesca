@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T13:18",
+ "updated": "2026-12-26T12:44",
  "fuente": "Información elaborada por la Agencia Estatal de Meteorología (AEMET)",
  "cubillas": {
   "2026-11-27": {
@@ -264,11 +264,11 @@
    "source": "AEMET Albolote"
   },
   "2026-12-26": {
-   "tmin": 6,
-   "tmax": 20,
+   "tmin": 5,
+   "tmax": 19,
    "windMax": 5,
-   "windDir": "NE",
-   "sky": "Poco nuboso",
+   "windDir": "S",
+   "sky": "Despejado",
    "rain": 0,
    "source": "AEMET Albolote"
   },
@@ -276,45 +276,54 @@
    "tmin": 6,
    "tmax": 20,
    "windMax": 5,
-   "windDir": "NE",
+   "windDir": "S",
    "sky": "Poco nuboso",
    "rain": 0,
    "source": "AEMET Albolote"
   },
   "2026-12-28": {
-   "tmin": 3,
-   "tmax": 15,
+   "tmin": 4,
+   "tmax": 16,
+   "windMax": 5,
+   "windDir": "SE",
+   "sky": "Poco nuboso",
+   "rain": 0,
+   "source": "AEMET Albolote"
+  },
+  "2026-12-29": {
+   "tmin": 4,
+   "tmax": 18,
+   "windMax": 0,
+   "windDir": "Calma",
+   "sky": "Nubes altas",
+   "rain": 0,
+   "source": "AEMET Albolote"
+  },
+  "2026-12-30": {
+   "tmin": 4,
+   "tmax": 16,
    "windMax": 0,
    "windDir": "Calma",
    "sky": "Intervalos nubosos",
    "rain": 20,
    "source": "AEMET Albolote"
   },
-  "2026-12-29": {
-   "tmin": 2,
-   "tmax": 14,
-   "windMax": 0,
-   "windDir": "Calma",
-   "sky": "Intervalos nubosos",
-   "rain": 10,
-   "source": "AEMET Albolote"
-  },
-  "2026-12-30": {
-   "tmin": 3,
-   "tmax": 14,
-   "windMax": 0,
-   "windDir": "Calma",
-   "sky": "Intervalos nubosos con lluvia escasa",
-   "rain": 50,
-   "source": "AEMET Albolote"
-  },
   "2026-12-31": {
-   "tmin": 1,
-   "tmax": 12,
-   "windMax": 0,
-   "windDir": "Calma",
-   "sky": "Intervalos nubosos con lluvia escasa",
-   "rain": 55,
+   "tmin": 2,
+   "tmax": 13,
+   "windMax": 5,
+   "windDir": "NO",
+   "sky": "Nuboso",
+   "rain": 25,
+   "source": "AEMET Albolote"
+  },
+  "2027-01-01": {
+   "tmin": -1,
+   "tmax": 13,
+   "windMax": 5,
+   "windDir": "SO",
+   "sky": "Despejado",
+   "rain": 5,
    "source": "AEMET Albolote"
   }
  },
@@ -582,11 +591,11 @@
    "source": "AEMET Colomera"
   },
   "2026-12-26": {
-   "tmin": 5,
+   "tmin": 4,
    "tmax": 19,
    "windMax": 10,
    "windDir": "NE",
-   "sky": "Poco nuboso",
+   "sky": "Despejado",
    "rain": 0,
    "source": "AEMET Colomera"
   },
@@ -594,45 +603,54 @@
    "tmin": 4,
    "tmax": 18,
    "windMax": 10,
-   "windDir": "NE",
+   "windDir": "E",
    "sky": "Poco nuboso",
    "rain": 0,
    "source": "AEMET Colomera"
   },
   "2026-12-28": {
    "tmin": 2,
-   "tmax": 13,
+   "tmax": 14,
    "windMax": 10,
-   "windDir": "N",
-   "sky": "Intervalos nubosos",
-   "rain": 15,
+   "windDir": "NE",
+   "sky": "Poco nuboso",
+   "rain": 0,
    "source": "AEMET Colomera"
   },
   "2026-12-29": {
-   "tmin": 0,
-   "tmax": 12,
-   "windMax": 0,
-   "windDir": "Calma",
-   "sky": "Intervalos nubosos",
-   "rain": 10,
+   "tmin": 2,
+   "tmax": 15,
+   "windMax": 5,
+   "windDir": "N",
+   "sky": "Nubes altas",
+   "rain": 0,
    "source": "AEMET Colomera"
   },
   "2026-12-30": {
-   "tmin": 1,
-   "tmax": 12,
+   "tmin": 2,
+   "tmax": 14,
    "windMax": 5,
-   "windDir": "O",
-   "sky": "Intervalos nubosos con lluvia escasa",
-   "rain": 50,
+   "windDir": "SO",
+   "sky": "Intervalos nubosos",
+   "rain": 20,
    "source": "AEMET Colomera"
   },
   "2026-12-31": {
-   "tmin": -1,
+   "tmin": 0,
    "tmax": 10,
-   "windMax": 0,
-   "windDir": "Calma",
-   "sky": "Intervalos nubosos con lluvia escasa",
-   "rain": 55,
+   "windMax": 10,
+   "windDir": "NO",
+   "sky": "Muy nuboso",
+   "rain": 30,
+   "source": "AEMET Colomera"
+  },
+  "2027-01-01": {
+   "tmin": -2,
+   "tmax": 11,
+   "windMax": 10,
+   "windDir": "NE",
+   "sky": "Despejado",
+   "rain": 5,
    "source": "AEMET Colomera"
   }
  },
@@ -904,57 +922,66 @@
    "source": "AEMET El Pinar"
   },
   "2026-12-26": {
-   "tmin": 9,
-   "tmax": 24,
+   "tmin": 8,
+   "tmax": 23,
    "windMax": 10,
    "windDir": "NO",
-   "sky": "Poco nuboso",
+   "sky": "Despejado",
    "rain": 0,
    "source": "AEMET El Pinar"
   },
   "2026-12-27": {
    "tmin": 9,
-   "tmax": 23,
-   "windMax": 5,
+   "tmax": 22,
+   "windMax": 10,
    "windDir": "NO",
-   "sky": "Poco nuboso",
+   "sky": "Despejado",
    "rain": 0,
    "source": "AEMET El Pinar"
   },
   "2026-12-28": {
-   "tmin": 5,
+   "tmin": 6,
    "tmax": 16,
-   "windMax": 5,
-   "windDir": "S",
-   "sky": "Intervalos nubosos",
-   "rain": 35,
+   "windMax": 0,
+   "windDir": "Calma",
+   "sky": "Poco nuboso",
+   "rain": 0,
    "source": "AEMET El Pinar"
   },
   "2026-12-29": {
-   "tmin": 3,
-   "tmax": 15,
-   "windMax": 5,
-   "windDir": "SO",
-   "sky": "Intervalos nubosos",
-   "rain": 15,
+   "tmin": 6,
+   "tmax": 18,
+   "windMax": 0,
+   "windDir": "Calma",
+   "sky": "Nubes altas",
+   "rain": 0,
    "source": "AEMET El Pinar"
   },
   "2026-12-30": {
-   "tmin": 5,
-   "tmax": 17,
-   "windMax": 10,
-   "windDir": "NO",
-   "sky": "Intervalos nubosos",
-   "rain": 25,
+   "tmin": 7,
+   "tmax": 18,
+   "windMax": 0,
+   "windDir": "Calma",
+   "sky": "Nubes altas",
+   "rain": 5,
    "source": "AEMET El Pinar"
   },
   "2026-12-31": {
-   "tmin": 3,
-   "tmax": 15,
+   "tmin": 4,
+   "tmax": 16,
+   "windMax": 15,
+   "windDir": "NO",
+   "sky": "Intervalos nubosos",
+   "rain": 10,
+   "source": "AEMET El Pinar"
+  },
+  "2027-01-01": {
+   "tmin": 2,
+   "tmax": 14,
    "windMax": 0,
    "windDir": "Calma",
-   "sky": "Intervalos nubosos",
-   "rain": 40,
+   "sky": "Poco nuboso",
+   "rain": 5,
    "source": "AEMET El Pinar"
   }
  }
